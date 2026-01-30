@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <a href="index.html"><h1>ReadingBook</h1></a>
+            </ul>
+        </nav>
+    </header>
+<section id="banner">
+    <video autoplay muted loop playsinline>
+        <source src="video/Livro_Aberto_Vídeo_Pronto.mp4" type="video/mp4">
+       
+    </video>
+
+    <div class="banner-texto">
+        <h1>BookShop</h1>
+        <p>Os melhores livros para você</p>
+    </div>
+</section>
+    <main>
+        <section id="produtos">
+            <div class="box">
+                <img src="img/livro1.jpg" alt="Dom Casmurro">
+                <h2>Dom Casmurro</h2>
+                <p>Autor: Machado de Assis</p>
+                <p>Preço: R$ 29,90</p>
+                <button class="botao">Comprar</button>
+            </div> 
+
+            <div class="box">
+                <img src="img/livro2.jpg" alt="Memórias Póstumas de Brás Cubas">
+                <h2>Memórias Póstumas de Brás Cubas</h2>
+                <p>Autor: Machado de Assis</p>
+                <p>Preço: R$ 34,90</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro3.jpg" alt="1984">
+                <h2>1984</h2>
+                <p>Autor: George Orwell</p>
+                <p>Preço: R$ 39,90</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro4.jpg" alt="O Senhor dos Anéis">
+                <h2>O Senhor dos Anéis</h2>
+                <p>Autor: J.R.R. Tolkien</p>
+                <p>Preço: R$ 59,90</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro5.jpg" alt="O Pequeno Príncipe">
+                <h2>O Pequeno Príncipe</h2>
+                <p>Autor: Antoine de Saint-Exupéry</p>
+                <p>Preço: R$ 24,90</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro6.jpg" alt="A Revolução dos Bichos">
+                <h2>A Revolução dos Bichos</h2>
+                <p>Autor: George Orwell</p>
+                <p>Preço: R$ 27,90</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro7.jpg" alt="Luminária para livro">
+                <h2>Luminária Para Livro</h2>
+                <p>Preço: R$ 20,00</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro8.jpg" alt="Marcador de Página">
+                <h2>Marcador de Página</h2>
+                <p>Preço: R$ 5,00</p>
+                <button class="botao">Comprar</button>
+            </div>
+
+            <div class="box">
+                <img src="img/livro9.jpg" alt="Marca Texto">
+                <h2>Marca Texto</h2>
+                <p>Preço: R$ 15,00</p>
+                <button class="botao">Comprar</button>
+            </div>
+        </section>
+
+        <aside id="carrinho">
+            <h1>Carrinho</h1>
+            <ul id="lista-carrinho"></ul>
+            <p>Total: R$ <span id="total">0.00</span></p>
+            <button id="finalizar">Finalizar Compra</button>
+        </aside>
+    </main>
+    <footer class="footer">
+        <p>Feito por: Emily Ribeiro Loureço</p>
+    </footer>
+</body>
+</html>
+<script src="app.js"></script>
